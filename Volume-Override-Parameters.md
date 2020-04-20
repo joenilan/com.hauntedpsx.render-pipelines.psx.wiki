@@ -1,0 +1,45 @@
+## Quality Override Volume
+* **Is PSX Quality Enabled** - (bool) Controls whether or not the PSX + CRT simulation is rendering.
+
+## Precision Volume
+* **Geometry** - (float 0.0 - 1.0) Controls the vertex precision. Lower values creates more vertex jitter + snapping.
+* **Color** - Controls the color precision. Lower values creates more color banding along gradients.
+* **Framebuffer Dither** - If enabled, framebuffer banding will be dithered between using framebufferDitherTex specified in the PSXRenderPipelineResources.
+* **Draw Distance** - Controls the max distance (in meters) that triangles will render.
+
+## Lighting Volume
+* **Lighting Is Enabled** - Controls whether lighting is enabled or disabled.
+* **Baked Lighting Multiplier** - Controls the strength of the baked lighting information when applied to the mesh. 
+* **Vertex Color Lighting Multiplier** - Controls the strength of the vertex colors when applied to the mesh.
+
+## Fog Volume
+* **Color** - Controls color (and opacity) of global distance fog.
+* **Distance Min** - Controls the distance that the global fog starts.
+* **Distance Max** - Controls the distance that the global fog ends.
+
+## Tonemapper Volume
+* **Enabled** - Controls whether or not Tonemapping is enabled. Disabled is more faithful to PS1 content, as tonemapping was not popularized in games at the time. Enabled gives more creative control.
+* **Contrast** - Controls the contrast of the tonemapper.
+* **Shoulder** - Controls speed at which raw (radiance) values approach a tonemapped pixel value of 1.0.
+* **Graypoint In** - Controls the raw (radiance) value to place our graypoint compensation handle. Useful for ambient room light compensation.
+* **Graypoint Out** - Controls the output pixel valute to transform our graypoint compensation handle to. Useful for ambient room light compensation.
+* **Whitepoint** - Controls the raw (radiance) value at which the tonemapper will clip to 1.0.
+* **Cross Talk** - Controls the amount of cross talk of the R, G, B color channels. High cross talk causes bright colors to saturate towards white. Low cross talk causes bright colors to saturate towards it's pure hue.
+* **Saturation** - Controls global saturation of image. 0.0 applies no saturation modification (raw image). -1 is fully desaturated. 1 is max saturation.
+* **Cross Talk Saturation** - Controls saturation of the cross talk.
+
+## Cathode Ray Tube Volume
+* **Enabled** - Controls whether or not the CRT simulation is enabled.
+* **Bloom** - Controls the overall strength of the spatial ghosting across pixels.
+* **Grate Mask Scale** - Controls the scale of the RGB color matrix.
+* **Scanline Sharpness** - Controls the sharpness of the scanline overlay.
+* **Image Sharpness** - Controls the sharpness of the image displayed on the virtual CRT.
+* **Bloom Sharpness X** - Controls the sharpness (width) of bloom (spatial ghosting) horizontally.
+* **Bloom Sharpness Y** - Controls the sharpness (height) of bloom (spatial ghosting) vertically (across scanlines).
+* **Noise Intensity** - Controls the intensity of the simulated analog noise in the video signal.
+* **Noise Saturation** - Controls the Saturation of the simulated analog noise in the video signal. A value of 0.0 will produce pure place and white noise.
+* **Grate Mask Intensity Min** - Controls the blackpoint of the RGB color matrix cells.
+* **Grate Mask Intensity Max** - Controls the whitepoint of the RGB color matrix cells.
+* **Barrel Distortion X** - Controls the intensity of the simulated CRT barrel distortion (fish bowl effect) horizontally.
+* **Barrel Distortion Y** - Controls the intensity of the simulated CRT barrel distortion (fish bowl effect) vertically.
+* **Vignette** - Controls the amount of image darkening that occurs at the side of the CRT screen.
