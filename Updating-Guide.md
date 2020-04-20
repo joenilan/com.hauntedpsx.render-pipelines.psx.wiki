@@ -1,4 +1,6 @@
-**Before beginning the installation steps, ensure your Unity project is closed to decrease the risk of an issue occurring.**
+This guide will teach you how to update your project to the most recent version of the render pipeline. This is **ONLY** for people who have already installed the render pipeline in a preexisting project. **If you are starting from a new project, refer to the** [Installation Guide](https://github.com/pastasfuture/com.hauntedpsx.render-pipelines.psx/wiki/Installation-Guide)
+
+**Before beginning the update process, ensure your Unity project is closed to decrease the risk of an issue occurring.**
 
 ***
 
