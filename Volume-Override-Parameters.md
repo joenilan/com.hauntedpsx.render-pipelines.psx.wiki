@@ -1,3 +1,11 @@
+## Helpful Info
+
+[What is a volume?](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@7.3/manual/Volumes.html)
+
+[What are volume overrides?](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@7.3/manual/Volume-Components.html)
+
+***
+
 ## Quality Override Volume
 * **Is PSX Quality Enabled** - (bool) Controls whether or not the PSX + CRT simulation is rendering.
 
