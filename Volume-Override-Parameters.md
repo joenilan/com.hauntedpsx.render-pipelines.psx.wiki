@@ -21,9 +21,14 @@
 * **Vertex Color Lighting Multiplier** - Controls the strength of the vertex colors when applied to the mesh.
 
 ## Fog Volume
+* **Enabled** - Controls whether or not fog is enabled.
+* **Fog Falloff Mode** - Controls the shape of the fog falloff.
 * **Color** - Controls color (and opacity) of global distance fog.
 * **Distance Min** - Controls the distance that the global fog starts.
 * **Distance Max** - Controls the distance that the global fog ends.
+* **Height Falloff Enabled** - Controls whether or not the fog falls off vertically, in addition to in depth.
+* **Height Min** - Controls the height that fog reaches full opacity. Only has an effect if Height Falloff Enabled is true.
+* **Height Max** - Controls the height that fog reaches zero opacity. Only has an effect if Height Falloff Enabled is true.
 
 ## Tonemapper Volume
 * **Enabled** - Controls whether or not Tonemapping is enabled. Disabled is more faithful to PS1 content, as tonemapping was not popularized in games at the time. Enabled gives more creative control.
