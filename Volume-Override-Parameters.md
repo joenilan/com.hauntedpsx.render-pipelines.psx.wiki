@@ -44,6 +44,8 @@
 ## Cathode Ray Tube Volume
 * **Enabled** - Controls whether or not the CRT simulation is enabled.
 * **Bloom** - Controls the overall strength of the spatial ghosting across pixels.
+* **Grate Mask Mode** - Controls the R, G, B grate mask pattern.
+* **Grate Mask Texture** - Controls the R, G, B grate mask pattern using this texture's R, G, B values.
 * **Grate Mask Scale** - Controls the scale of the RGB color matrix.
 * **Scanline Sharpness** - Controls the sharpness of the scanline overlay.
 * **Image Sharpness** - Controls the sharpness of the image displayed on the virtual CRT.
