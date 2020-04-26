@@ -12,7 +12,9 @@
 ## Precision Volume
 * **Geometry** - (float 0.0 - 1.0) Controls the vertex precision. Lower values creates more vertex jitter + snapping.
 * **Color** - Controls the color precision. Lower values creates more color banding along gradients.
-* **Framebuffer Dither** - If enabled, framebuffer banding will be dithered between using framebufferDitherTex specified in the PSXRenderPipelineResources.
+* **Alpha** - Controls the alpha precision. Lower values creates more alpha (opacity) banding along fades.
+* **Affine Texture Warping** - Controls the amount of affine texture warping to apply. A value of 1.0 creates the most warping, and is most accurate to PSX hardware. A value of 0.0 creates no warping, uvs are perspective correct.
+* **Framebuffer Dither** - Controls the amount of dither applied between banding steps. A value of 1.0 fully breaks up banding (at the cost of dither noise). A value of 0.0 applies no dither, so banding artifacts from low precision color / alpha are fully visible. Framebuffer banding will be dithered between using framebufferDitherTex specified in the PSXRenderPipelineResources.
 * **Draw Distance** - Controls the max distance (in meters) that triangles will render.
 
 ## Lighting Volume
@@ -24,6 +26,9 @@
 * **Enabled** - Controls whether or not fog is enabled.
 * **Fog Falloff Mode** - Controls the shape of the fog falloff.
 * **Color** - Controls color (and opacity) of global distance fog.
+* **Precision Alpha** - Controls the fog alpha precision. Lower values creates more alpha (opacity) banding along fog fade.
+* **Alpha Dither Texture** - Specifies the texture to use for dithering fog alpha (opacity) between precision alpha banding steps.
+* **Alpha Dither** - Controls the amount of dither applied between fog precision alpha banding steps. A value of 1.0 fully breaks up banding (at the cost of dither noise). A value of 0.0 applies no dither, so banding artifacts from low precision fog alpha are fully visible.
 * **Distance Min** - Controls the distance that the global fog starts.
 * **Distance Max** - Controls the distance that the global fog ends.
 * **Height Falloff Enabled** - Controls whether or not the fog falls off vertically, in addition to in depth.
