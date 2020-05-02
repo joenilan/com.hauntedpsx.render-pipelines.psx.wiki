@@ -21,6 +21,9 @@
 * **Lighting Is Enabled** - Controls whether lighting is enabled or disabled.
 * **Baked Lighting Multiplier** - Controls the strength of the baked lighting information when applied to the mesh. 
 * **Vertex Color Lighting Multiplier** - Controls the strength of the vertex colors when applied to the mesh.
+* **Dynamic Lighting Multiplier** - Controls the intensity of dynamic lighting when applied to the surface. Set to 0.0 to globally disable dynamic light sources.
+* **Dynamic Lights Max** - Controls the maximum number of realtime light sources that can be active within the viewport. If the scene light count exceeds this, lights will be discarded.
+* **Dynamic Lights Max Per Object** - Controls the maximum number of realtime light sources that can affect a single object. Any lights that exceed this count will be discard. Reduce this value to improve performance. Increase this value to potentially improve quality.
 
 ## Fog Volume
 * **Enabled** - Controls whether or not fog is enabled.
