@@ -9,3 +9,7 @@ Unlike other render pipelines, HPSXRP does not currently support Unity's linear 
 ## Do I need to use the Universal Render Pipeline template in Unity Hub?
 
 Creating a new project with the URP template can sometimes use an older version of the scriptable render pipeline, which might not be supported by this render pipeline. It is recommended that you create your project using the basic 3D template.
+
+## I just updated the render pipeline and nothing is visible, what do I do? ##
+
+Restart Unity.
