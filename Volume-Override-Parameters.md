@@ -81,3 +81,10 @@
 * **Barrel Distortion X** - Controls the intensity of the simulated CRT barrel distortion (fish bowl effect) horizontally.
 * **Barrel Distortion Y** - Controls the intensity of the simulated CRT barrel distortion (fish bowl effect) vertically.
 * **Vignette** - Controls the amount of image darkening that occurs at the side of the CRT screen.
+
+## Compression Volume
+* **Enabled** - Controls whether or not to apply an MPEG4 / JPEG-style video block compression post processing effect.
+* **Weight** - Blends between the compressed image, and the raw uncompressed image. A value of 0.0 is the raw uncompressed image, a value of 1.0 is the full compressed image.
+* **Accuracy** - Controls the accuracy of the final block compression compared to the original image. Decrease value to add more compression artifacts.
+* **Mode** - Set to Accurate to perform block compression on all three channels. Set to Fast to only perform block compression on the image luminance, chroma is just discretized. In sRGB colorspace setting, luminance is the Green channel.
+* **Colorspace** - Controls the color space block compression + discretization is performed in. Different color spaces provide different perceptual accuracy. Artistically, use this parameter to fine tune the chrominance of color error that is introduced.
