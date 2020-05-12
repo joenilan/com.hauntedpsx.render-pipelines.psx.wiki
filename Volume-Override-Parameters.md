@@ -9,6 +9,13 @@
 ## Quality Override Volume
 * **Is PSX Quality Enabled** - (bool) Controls whether or not the PSX + CRT simulation is rendering.
 
+## Camera Volume
+* **Frame Limit Enabled** - Controls whether or not to limit rendering frame rate. Set to false to allow the render pipeline to render as high of an FPS as the system will support. Set to true to specify a target frame rate. Useful for simulating feeling of slower PSX era games, or to simulate video (30 fps) or film (24 fps).
+* **Frame Limit** - Controls the target frame rate when frame limit is enabled.
+* **Aspect Ratio Mode** - Conrols how the aspect ratio of the camera is handled. Free mode will render the frame at the native aspect ratio of the window. Locked mode will force the camera to render at the exact aspect ratio specified by the Rasterization Resolution parameters. Locked is useful if you want to force the screen into 4:3 for a more authentic PSX experience, or into an ultra wide mode for cinematics.
+* **Rasterization Resolution X** - Controls the pixel width of the framebuffer that objects are rendered to. i.e: to simulate PSX Mode 0 rendering, set this to 256. If Aspect Ratio Mode is set to Free, this value is treated as a target, rather than an absolute resolution. HPSXRP will automatically adapt the true resolution of it's framebuffer to correctly match the screen aspect ratio, while keeping the pixel density of the target specified here.
+* **Rasterization Resolution Y** - Controls the pixel height of the framebuffer that objects are rendered to. i.e: to simulate PSX Mode 0 rendering, set this to 240. If Aspect Ratio Mode is set to Free, this value is treated as a target, rather than an absolute resolution. HPSXRP will automatically adapt the true resolution of it's framebuffer to correctly match the screen aspect ratio, while keeping the pixel density of the target specified here.
+
 ## Precision Volume
 * **Geometry** - (float 0.0 - 1.0) Controls the vertex precision. Lower values creates more vertex jitter + snapping.
 * **Color** - Controls the color precision. Lower values creates more color banding along gradients.
