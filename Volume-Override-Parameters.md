@@ -44,6 +44,14 @@
 * **Height Falloff Enabled** - Controls whether or not the fog falls off vertically, in addition to in depth.
 * **Height Min** - Controls the height that fog reaches full opacity. Only has an effect if Height Falloff Enabled is true.
 * **Height Max** - Controls the height that fog reaches zero opacity. Only has an effect if Height Falloff Enabled is true.
+* **Secondary Fog Layer Enabled** - Controls whether or not to apply a second layer of fog. A second layer can be useful for simulating soft global fog, in addition to sharper, low hanging height fog. Computing a second fog layer comes at additional cost and should be disabled when not necessary.
+* **Fog Falloff Mode Secondary** - Controls the shape of the fog falloff.
+* **Color Secondary** - Controls color (and opacity) of global distance fog.
+* **Distance Min Secondary** - Controls the distance that the global fog starts.
+* **Distance Max Secondary** - Controls the distance that the global fog ends.
+* **Height Falloff Enabled Secondary** - Controls whether or not the fog falls off vertically, in addition to in depth.
+* **Height Min Secondary** - Controls the height that fog reaches full opacity. Only has an effect if Height Falloff Enabled is true.
+* **Height Max Secondary** - Controls the height that fog reaches zero opacity. Only has an effect if Height Falloff Enabled is true.
 
 ## Tonemapper Volume
 * **Enabled** - Controls whether or not Tonemapping is enabled. Disabled is more faithful to PS1 content, as tonemapping was not popularized in games at the time. Enabled gives more creative control.
