@@ -5,10 +5,9 @@ Here you can find information about how to import and utilize the Haunted PS1 Re
 
 ### Features planned but not yet implemented:
 
-- Terrain Shader Support
-- Dynamic Lighting and Shadows Support
-- Per-pixel Mode for Lighting Fog
-- Skybox
+- Terrain Shader Support.
+- Dynamic Shadows Support.
+- Skybox.
 - Mode7 floor plane option.
 
 ***
