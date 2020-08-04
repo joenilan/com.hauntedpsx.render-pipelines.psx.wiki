@@ -24,6 +24,7 @@ Disabling the depth buffer also comes at a performance cost, as back to front re
 ## Precision Volume
 * **Geometry** - (float 0.0 - 1.0) Controls the vertex precision. Lower values creates more vertex jitter + snapping.
 * **Color** - Controls the color precision. Lower values creates more color banding along gradients.
+* **Chroma** - Controls the amount of chroma shift that is visible within color precision banding steps. A value of 1.0 adds precision in the green channel, useful for simulating a 5:6:5 style color space. This also means grayscale values will always have a chroma tint, creating a grungier look. A value of 0.0 gives you consistent precision across R, G and B channels, grayscale values with no chroma tint.
 * **Alpha** - Controls the alpha precision. Lower values creates more alpha (opacity) banding along fades.
 * **Affine Texture Warping** - Controls the amount of affine texture warping to apply. A value of 1.0 creates the most warping, and is most accurate to PSX hardware. A value of 0.0 creates no warping, uvs are perspective correct.
 * **Framebuffer Dither** - Controls the amount of dither applied between banding steps. A value of 1.0 fully breaks up banding (at the cost of dither noise). A value of 0.0 applies no dither, so banding artifacts from low precision color / alpha are fully visible. Framebuffer banding will be dithered between using framebufferDitherTex specified in the PSXRenderPipelineResources.
