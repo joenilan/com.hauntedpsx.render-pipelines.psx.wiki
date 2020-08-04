@@ -3,7 +3,7 @@ This guide will teach you how to update your project to the most recent version 
 **Before beginning the update process, ensure your Unity project is closed to decrease the risk of an issue occurring.**
 
 ***
-
+# Updating in a 2019.3 Project
 In order to update your version of the HPS1RP, follow these steps:
 1. Open the text file located in ``[Your Project Directory]/Packages/manifest.json``
 2. Near the bottom of the text file, there should be a section labeled "lock". Inside of it, you need to delete a section of code that looks like this:
