@@ -6,7 +6,6 @@ Here you can find information about how to import and utilize the Haunted PS1 Re
 ### Features planned but not yet implemented:
 
 - Dynamic Shadows Support.
-- Skybox.
 - Mode7 floor plane option.
 
 ***
