@@ -94,3 +94,10 @@ Disabling the depth buffer also comes at a performance cost, as back to front re
 * **Accuracy** - Controls the accuracy of the final block compression compared to the original image. Decrease value to add more compression artifacts.
 * **Mode** - Set to Accurate to perform block compression on all three channels. Set to Fast to only perform block compression on the image luminance, chroma is just discretized. In sRGB colorspace setting, luminance is the Green channel.
 * **Colorspace** - Controls the color space block compression + discretization is performed in. Different color spaces provide different perceptual accuracy. Artistically, use this parameter to fine tune the chrominance of color error that is introduced.
+
+## Sky Volume
+* **Sky Mode** - Controls the mode the sky is rendered in.
+    * **Fog Color** - Fills the sky with the fog color defined in the Fog Volume. Useful for smooth blending between fog and sky.
+    * **Background Color** - Fills the sky with the background color defined on your Camera.
+    * **Skybox** - Fills the sky with the Skybox Texture specified on this Sky Volume.
+    * **Tiled Layers** - Renders the sky using two 2D textures, projected onto an ellipsoid, tiled, scrolled, and blended. Useful for emulating Quake-era skies.
