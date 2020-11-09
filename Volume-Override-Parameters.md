@@ -101,3 +101,12 @@ Disabling the depth buffer also comes at a performance cost, as back to front re
     * **Background Color** - Fills the sky with the background color defined on your Camera.
     * **Skybox** - Fills the sky with the Skybox Texture specified on this Sky Volume.
     * **Tiled Layers** - Renders the sky using two 2D textures, projected onto an ellipsoid, tiled, scrolled, and blended. Useful for emulating Quake-era skies.
+* **Framebuffer Dither Weight** - Controls the amount of dither applied to the sky between precision steps. A value of 0.0 will apply no dither to the sky. A value of 1.0 will apply the maximum amount of dither specified in the PrecisionVolume settings.
+* **Sky Rotation** - Rotation of sky in euler degrees.
+* **Texture Filter Mode** - Currently only available in SkyMode.TiledLayers. Same behavior as Texture Filter Mode on materials. Controls how the Sky textures are filtered.
+    * **TextureFilterMode.TextureImportSettings** - The standard unity behavior. Textures will be filtered using the texture's import settings.
+    * **TextureFilterMode.Point** - Forces PSX era nearest neighbor point sampling, regardless of texture import settings.
+    * **TextureFilterMode.PointMipmaps** The same as TextureFilterMode.Point but supports supports point sampled lods via the texture's mipmap chain.
+    * **TextureFilterMode.N64** Forces N64 era 3-point barycentric texture filtering.
+    * **TextureFilterMode.N64MipMaps** The same as TextureFilterMode.N64 but supports N64 sampled lods via the texture's mipmap chain.
+* **Skybox Texture** - Accepts Cubemap Textures. Available / used only in SkyMode.Skybox.
